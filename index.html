@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drona - Student & Teacher Dashboard</title>
+  <style>
+    :root{--accent:#2b6cb0;--muted:#6b7280}
+    body{font-family:Inter, system-ui, Arial, sans-serif; margin:0; color:#111}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#6b46c1);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none}
+    .hero{display:flex;gap:32px;align-items:center;padding:28px 0}
+    .hero .left{flex:1}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{color:var(--muted);margin-top:8px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;margin-top:12px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{border-radius:10px;padding:14px;border:1px solid #e6e9ef;background:#fff;box-shadow:0 6px 18px rgba(15,23,42,0.03)}
+    .card h3{margin:0 0 8px 0}
+    footer{border-top:1px solid #eee;padding:18px 0;margin-top:28px;color:var(--muted);font-size:14px}
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .screenshot{height:140px;border-radius:8px;background:linear-gradient(90deg,#f3f4f6,#fff);display:flex;align-items:center;justify-content:center;color:#9ca3af}
+
+    @media (max-width:600px){
+      .hero{flex-direction:column}
+      .hero h1{font-size:22px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">D</div>
+        <div>
+          <div style="font-weight:700">Drona</div>
+          <div class="muted" style="font-size:12px">AI-assisted learning platform</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <h1>Drona — smarter study, better results</h1>
+        <p>An easy-to-use web app for teachers and students: personalized lessons, AI tutor, quizzes, progress tracking and admin tools.</p>
+        <a class="btn" href="#features">See features</a>
+      </div>
+      <div class="right">
+        <div class="screenshot">Student Dashboard (placeholder)</div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Key features</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>AI Tutor</h3>
+          <p class="muted">Adaptive learning engine that suggests topics, practice questions and explanations.</p>
+        </article>
+        <article class="card">
+          <h3>Student Dashboard</h3>
+          <p class="muted">Track progress, view assignments, join quizzes and chat with the AI tutor.</p>
+        </article>
+        <article class="card">
+          <h3>Admin Dashboard</h3>
+          <p class="muted">Manage users, create content, review analytics and export reports.</p>
+        </article>
+        <article class="card">
+          <h3>Quiz & Feedback</h3>
+          <p class="muted">Auto-generated quizzes with instant grading and teacher feedback module.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screens" style="margin-top:20px">
+      <h2>Screens (mockups)</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="screenshot">Login / Signup</div>
+        </div>
+        <div class="card">
+          <div class="screenshot">AI Tutor Chat</div>
+        </div>
+        <div class="card">
+          <div class="screenshot">Quiz Interface</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" style="margin-top:22px">
+      <h2>How it works (simple)</h2>
+      <ol class="muted">
+        <li>Teachers create courses and upload resources.</li>
+        <li>AI analyses the syllabus and suggests practice sets.</li>
+        <li>Students take quizzes, view personalised revision plans.</li>
+        <li>Admins monitor progress and export reports.</li>
+      </ol>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact</h2>
+      <p class="muted">For demo or design files, email: <strong>hello@drona.example</strong></p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Drona — Simple demo page. Built for prototyping.
+    </footer>
+  </div>
+
+  <script>
+    // small JS: set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
